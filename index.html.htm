@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<!-- saved from url=(0067)file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#epoha -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Поэты Серебряного века — учебная страница для 11 класса</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./Поэты Серебряного века — учебная страница для 11 класса_files/css2" rel="stylesheet">
+<style>
+:root{
+  --bg:#171226; --bg2:#1f1834; --panel:#241b3d; --panel2:#2c2150;
+  --ink:#efe9ff; --muted:#b7abd8; --gold:#d4af37; --gold2:#f3d476;
+  --silver:#c9c3e0; --rose:#d98a94; --blue:#7ea8d8; --green:#8fce9b;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(212,175,55,.12), transparent 60%),
+    radial-gradient(900px 500px at 10% 20%, rgba(126,168,216,.10), transparent 60%),
+    linear-gradient(180deg, var(--bg) 0%, #130f20 100%);
+  color:var(--ink);
+  font-family:'Inter',Arial,sans-serif; line-height:1.62; font-size:17px;
+}
+.serif{font-family:'Playfair Display',Georgia,'Times New Roman',serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* ---------- NAV ---------- */
+nav{position:sticky;top:0;z-index:50;background:rgba(23,18,38,.85);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(212,175,55,.25)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:2px;align-items:center;padding:10px 20px}
+nav a{color:var(--silver);text-decoration:none;font-size:14.5px;padding:7px 12px;border-radius:20px;transition:.25s}
+nav a:hover{background:rgba(212,175,55,.15);color:var(--gold2)}
+nav .logo{font-family:'Playfair Display',serif;font-weight:700;color:var(--gold);margin-right:14px;font-size:17px}
+
+/* ---------- HERO ---------- */
+header.hero{padding:76px 20px 60px;text-align:center;position:relative;overflow:hidden}
+.hero .era{letter-spacing:.35em;text-transform:uppercase;color:var(--silver);font-size:13px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(40px,7vw,72px);font-weight:700;line-height:1.08;margin:14px 0 8px;
+  background:linear-gradient(100deg,#f5e9c8 0%, var(--gold2) 30%, #e8e3ff 60%, #b9c9ea 85%);
+  background-size:200% auto; -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.hero .sub{color:var(--muted);max-width:640px;margin:6px auto 26px}
+.hero .orn{color:var(--gold);font-size:22px;letter-spacing:.6em;margin:18px 0 0}
+.spark{position:absolute;width:4px;height:4px;border-radius:50%;background:var(--gold2);
+  box-shadow:0 0 12px 3px rgba(212,175,55,.55);opacity:0;animation:tw 6s infinite}
+@keyframes tw{0%,100%{opacity:0;transform:translateY(0) scale(.6)}50%{opacity:.9;transform:translateY(-26px) scale(1)}}
+.cta{display:inline-block;margin-top:26px;padding:13px 30px;border:1px solid var(--gold);border-radius:30px;
+  color:var(--gold2);text-decoration:none;letter-spacing:.08em;transition:.3s}
+.cta:hover{background:var(--gold);color:#1c1430}
+
+/* ---------- SECTIONS ---------- */
+section{padding:64px 0 8px}
+.sec-head{text-align:center;margin-bottom:36px}
+.sec-head .kicker{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:12.5px}
+.sec-head h2{font-family:'Playfair Display',serif;font-size:clamp(28px,4.4vw,42px);margin:8px 0 10px;color:#f6efdd}
+.sec-head p{color:var(--muted);max-width:720px;margin:0 auto}
+.divider{width:120px;height:2px;margin:16px auto 0;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.on{opacity:1;transform:none}
+
+/* ---------- EPOCHA ---------- */
+.intro-cols{display:grid;grid-template-columns:1.4fr 1fr;gap:26px;align-items:start}
+@media(max-width:860px){.intro-cols{grid-template-columns:1fr}}
+.panel{background:linear-gradient(160deg,var(--panel) 0%, var(--panel2) 100%);
+  border:1px solid rgba(212,175,55,.22);border-radius:16px;padding:26px 28px}
+.panel h3{font-family:'Playfair Display',serif;color:var(--gold2);font-size:21px;margin-bottom:10px}
+.panel p, .panel li{color:var(--silver)}
+.bigquote{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(19px,2.6vw,25px);color:#f3ecd8;
+  border-left:3px solid var(--gold);padding:6px 0 6px 20px;margin:8px 0 14px}
+.bigquote small{display:block;font-style:normal;font-family:'Inter',sans-serif;color:var(--muted);font-size:13px;margin-top:8px}
+
+/* timeline */
+.tl{position:relative;margin:34px 0 10px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:12px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--gold),rgba(126,168,216,.4))}
+.tl-item{position:relative;margin:0 0 22px;opacity:0;transform:translateX(-18px);transition:.7s}
+.tl-item.on{opacity:1;transform:none}
+.tl-item::before{content:"";position:absolute;left:-28px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 4px rgba(212,175,55,.2)}
+.tl-year{font-family:'Playfair Display',serif;color:var(--gold2);font-size:20px}
+.tl-item h4{margin:2px 0 4px;font-size:16.5px;color:#f2ecdd}
+.tl-item p{color:var(--muted);font-size:15px;max-width:760px}
+
+/* movements table */
+table.dir{width:100%;border-collapse:collapse;margin:22px 0 8px;font-size:15.5px}
+table.dir th,table.dir td{border:1px solid rgba(201,195,224,.22);padding:11px 13px;text-align:left;vertical-align:top}
+table.dir th{background:rgba(212,175,55,.14);color:var(--gold2);font-weight:600}
+table.dir td{color:var(--silver);background:rgba(255,255,255,.025)}
+table.dir td b{color:var(--ink)}
+
+/* dictionary */
+details.dict{background:rgba(255,255,255,.03);border:1px solid rgba(201,195,224,.18);border-radius:12px;
+  margin:10px 0;overflow:hidden}
+details.dict summary{cursor:pointer;padding:14px 18px;color:var(--gold2);font-weight:600;list-style:none;position:relative}
+details.dict summary::after{content:"+";position:absolute;right:18px;font-size:20px;color:var(--gold)}
+details.dict[open] summary::after{content:"–"}
+details.dict .body{padding:0 18px 16px;color:var(--silver);font-size:15.5px}
+details.dict .body i{color:#e6dcc6}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="logo">❦ Серебряный век</span>
+    <a href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#epoha">Эпоха</a>
+    <a href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#poety">Поэты</a>
+    <a href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#galereya">Галерея</a>
+    <a href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#teksty">Тексты</a>
+    <a href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#media">Медиатека</a>
+    <a href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#igry">Игры</a>
+    <a href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#victorina">Викторина</a>
+    <a href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#metodika">Методика</a>
+    <a href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#oproekt">О проекте</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="spark" style="left:12%;top:30%;animation-delay:.4s"></span>
+  <span class="spark" style="left:24%;top:62%;animation-delay:1.6s"></span>
+  <span class="spark" style="left:70%;top:24%;animation-delay:2.7s"></span>
+  <span class="spark" style="left:86%;top:55%;animation-delay:3.4s"></span>
+  <span class="spark" style="left:52%;top:14%;animation-delay:4.6s"></span>
+  <div class="era serif">1892 — 1921</div>
+  <h1>Серебряный век</h1>
+  <p class="sub serif" style="font-size:20px">«Быть может, всё в жизни лишь средство<br>для ярко-певучих стихов…»</p>
+  <p class="sub">Учебная веб-страница проекта по литературе для 11 класса: эпоха, поэты, тексты, интерактивные проверки и медиатека.</p>
+  <a class="cta" href="file:///C:/Users/user/Desktop/Poety_Serebryanogo_veka_v4.html#epoha">Начать путешествие ↓</a>
+  <div class="orn">✦ ✦ ✦</div>
+</header>
+
+<section id="epoha">
+  <div class="wrap">
+    <div class="sec-head reveal on">
+      <div class="kicker">Раздел I</div>
+      <h2 class="serif">Эпоха</h2>
+      <p>Тридцать лет, в которых русская поэзия открыла заново и культ красоты, и голос совести.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="intro-cols">
+      <div class="panel reveal on">
+        <h3 class="serif">Что это было за время?</h3>
+        <div class="bigquote serif">«Мистическое содержание, символы и расширение художественной впечатлительности»
+          <small>— три элемента нового искусства, провозглашённые Д. С. Мережковским в лекции 1892 года. Серебряный век не «отражал» действительность — он творил рядом с ней второй мир, мир эстетических иллюзий.</small></div>
+        <p><b>Серебряный век</b> — условное название периода русской поэзии примерно от начала 1890-х до 1917–1920-х годов. За это короткое время сменились три поэтических направления модернизма — <b>символизм, акмеизм и футуризм</b> — и каждое выступило со своей программой, манифестом, журналом и школой чтения.</p>
+        <p>Хронологически эпоха невелика — около четверти века, — но плотность творческих программ делает её одним из самых насыщенных периодов русской литературы. Отсюда и школьная сложность: десятки имён, три эстетики, спор о назначении искусства. Эта страница — ваш маршрут по эпохе: от манифестов к портретам поэтов, от текстов — к игре и проверке себя.</p>
+      </div>
+      <div class="panel reveal on">
+        <h3 class="serif">Понятие спорное!</h3>
+        <p>Термин «Серебряный век» — не строгое научное понятие, а <b>метафора</b> (по аналогии с золотым веком Пушкина). В начале XX века поэты сами себя так не называли — выражение закрепилось уже в эмигрантской критике 1930–40-х годов. Умение отличать поэтический образ от научного термина — первый навык, который тренирует эта тема.</p>
+        <p style="margin-top:10px">Три вопроса, которыми живёт вся страница:</p>
+        <p>❶ Как новые направления видели <i>назначение поэзии</i>?<br>
+           ❷ Чем <b>образ-символ</b> отличается от живописной <b>детали</b>?<br>
+           ❸ Что переживает человек, попавший в эпоху перелома?</p>
+      </div>
+    </div>
+
+    <div class="sec-head reveal on" style="margin-top:46px">
+      <div class="kicker">Хронология</div>
+      <h2 class="serif" style="font-size:30px">Лента времени</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="tl">
+      <div class="tl-item on"><div class="tl-year">1892</div><h4>Манифест символизма</h4><p>Д. С. Мережковский читает лекцию «О причинах упада и о новых течениях в современной русской литературе»: провозглашены «мистическое содержание» и «вечные начала» в искусстве.</p></div>
+      <div class="tl-item on"><div class="tl-year">1894</div><h4>«Русские символисты»</h4><p>Выходят три крошечных сборника В. Я. Брюсова. Критика высмеивает незадачливого дебютанта — а через десять лет он возглавит всё направление.</p></div>
+      <div class="tl-item on"><div class="tl-year">1904</div><h4>Журнал «Весы» и «Стихи о Прекрасной Даме»</h4><p>Символизм становится литературной властью: свой журнал, издательство, критика. Блок выходит к читателям как поэт Богоявленной Девы.</p></div>
+      <div class="tl-item on"><div class="tl-year">1909</div><h4>Журнал «Аполлон»</h4><p>Петербуржский эстетский журнал, будущая трибуна акмеизма, ставит «хорошую форму» против «мистического хаоса».</p></div>
+      <div class="tl-item on"><div class="tl-year">1911</div><h4>«Бродячая собака» и «Цех поэтов»</h4><p>Открывается легендарное литературное кафе-кабаре; Гумилёв и Городецкий создают «Цех поэтов» — рождается акмеизм: «ясность, весомость слова».</p></div>
+      <div class="tl-item on"><div class="tl-year">1912</div><h4>«Пощёчина общественному вкусу»</h4><p>Футуристы с ноздрёй, вырезанной в сюртуке, требуют «сбросить классиков с парохода современности».</p></div>
+      <div class="tl-item on"><div class="tl-year">1913</div><h4>Манифесты акмеизма и «Вечер»</h4><p>Гумилёв и Городецкий публикуют манифесты акмеизма в журнале «Аполлон»; на исходе года выходит первый сборник Ахматовой «Вечер» (на титуле — 1914) — сборник, который читает вся Россия.</p></div>
+      <div class="tl-item on"><div class="tl-year">1918</div><h4>«Король поэтов»</h4><p>На петроградском вечере голосованием избирают «короля поэтов»: Игорь Северянин обходит Блока и Маяковского. Через несколько месяцев самого Северянина позорно «свергнут» с того же пьедестала.</p></div>
+      <div class="tl-item on"><div class="tl-year">1920</div><h4>«Пегасовский угол» и последние вечера</h4><p>Московское продолжение «Бродячей собаки» — кафе «Пегасовский угол» (1919–1922): эпоха умирает красиво, ещё устраивая свои праздники; Ходасевич в эти годы пишет «Перед зеркалом».</p></div>
+      <div class="tl-item on"><div class="tl-year">1921</div><h4>Август: конец эпохи</h4><p>7 августа умирает Александр Блок; 25 августа расстрелян Николай Гумилёв. Эпоха, начавшаяся манифестом, заканчивается двумя смертью-символами — и это тоже предмет анализа на этой странице.</p></div>
+    </div>
+
+    <div class="panel reveal on" style="margin-top:30px">
+      <h3 class="serif">Три направления модернизма</h3>
+      <table class="dir">
+        <tbody><tr><th>Направление</th><th>Программа / манифест</th><th>Ключевая идея</th><th>Главные имена</th></tr>
+        <tr><td><b>Символизм</b></td><td>Лекция Мережковского, 1892; манифесты Брюсова; «Мистические распевы» Вяч. Иванова</td><td>Мир явлений лишь отражает высший, невидимый мир; поэзия — «сноп лучей» тайны; образ-символ многозначен</td><td>Мережковский, Брюсов, Бальмонт, Белый, Блок</td></tr>
+        <tr><td><b>Акмеизм</b></td><td>«Цех поэтов», 1911–1912; манифесты Гумилёва и Городецкого</td><td>«Ясность, весомость слова»; пластика детали, культ мастерства, «тоска по мировой культуре»</td><td>Гумилёв, Ахматова, Мандельштам, Городецкий</td></tr>
+        <tr><td><b>Футуризм</b></td><td>«Пощёчина общественному вкусу», 1912</td><td>Бунт против старого языка и литературы; словотворчество, урбанистика, шок как приём</td><td>Маяковский, Хлебников, Северянин (эгофутуризм)</td></tr>
+      </tbody></table>
+      <p style="font-size:14px;color:var(--muted)">Обратите внимание: границы направлений подвижны. Анненский формально не принадлежал ни к одной школе, но символисты считали его своим учителем; Ходасевич начинал как участник символистских изданий и вышел из них к «большой ясности».</p>
+    </div>
+
+    <div class="sec-head reveal on" style="margin-top:44px">
+      <div class="kicker">Словарь</div>
+      <h2 class="serif" style="font-size:28px">Шесть ключевых понятий темы</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="wrap reveal on" style="padding:0">
+    <details class="dict" open=""><summary>Модернизм</summary><div class="body">Общее название искусства конца XIX — начала XX века, которое противопоставило себя классике XIX века: искало новые формы для новой эпохи, отказалось от прямого «отражения» жизни в пользу её переустройства в образах. Внутри модернизма — три поэтических направления этой страницы.</div></details>
+    <details class="dict"><summary>Символизм</summary><div class="body">Направление, для которого <i>вещь — лишь знак невидимой сущности</i>. Символ принципиально многозначен: «Прекрасная Дама» Блока — и живая женщина, и душа мира, и Россия, и Вечная Женственность. Читать символ «однозначно» — значит не читать его вовсе.</div></details>
+    <details class="dict"><summary>Акмеизм</summary><div class="body">От <i>akme</i> — «высшая степень, цветущая пора». Реакция на символизм: вернуть слову весомость, а стихотворению — ясную пластическую форму. Природа, деталь, экзотика «Жирафа» — не бегство от тайны, а форма её сохранения.</div></details>
+    <details class="dict"><summary>Футуризм</summary><div class="body">Искусство будущего, бунт против «старого» языка. В русском футуризме два крыла: кубофутуризм Маяковского и Хлебникова с его словотворчеством и <i>эгофутуризм</i> Северянина с эстетством и сладкогласием. Общего у них — шоковая подача и городской ритм.</div></details>
+    <details class="dict"><summary>Лирический герой</summary><div class="body">Не сам автор, а образ «я» в стихотворении: носитель интонации, настроения, мира ценностей. У Бальмонта лирический герой — «певец солнца»; у Сологуба — пленённый зверь. Различать автора и героя — обязательный навык анализа модернистской лирики.</div></details>
+    <details class="dict" open=""><summary>Образ-символ</summary><div class="body">Устойчивый многозначный образ, собирающий вокруг себя смыслы эпохи: «Незнакомка» Блока — не только гостья ресторана, а целая мифология двух миров. На странице образ-символ ищите в каждом разделе «Текстов».</div></details>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ---------- POETS ---------- */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:22px;margin-top:10px}
+.poet{background:linear-gradient(160deg,var(--panel) 0%, var(--panel2) 100%);border:1px solid rgba(212,175,55,.2);
+  border-radius:18px;overflow:hidden;transition:.35s;position:relative}
+.poet:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.45);border-color:rgba(212,175,55,.5)}
+.photo{position:relative;height:270px;overflow:hidden;background:linear-gradient(135deg,#2a2148,#3a2d63)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:sepia(.25) saturate(.9) contrast(1.03);
+  transition:.5s}
+.poet:hover .photo img{transform:scale(1.05);filter:sepia(.1) saturate(1)}
+.photo .mono{display:none;position:absolute;inset:0;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-size:74px;color:rgba(212,175,55,.55);text-shadow:0 0 30px rgba(212,175,55,.4)}
+.photo.fallback img{display:none}
+.photo.fallback .mono{display:flex}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%, rgba(23,18,38,.95))}
+.pov{position:absolute;left:14px;top:14px;z-index:2;font-size:11.5px;letter-spacing:.08em;padding:4px 12px;border-radius:14px;
+  background:rgba(23,18,38,.75);border:1px solid rgba(212,175,55,.5);color:var(--gold2)}
+.pmono2{position:absolute;bottom:10px;left:16px;z-index:2;font-family:'Playfair Display',serif;font-size:20px;color:#f4eeda}
+.pyears{position:absolute;bottom:10px;right:16px;z-index:2;font-size:12.5px;color:var(--muted)}
+.pbody{padding:18px 20px 20px}
+.pbody h3{font-family:'Playfair Display',serif;font-size:22px;color:#f6efdd}
+.pquote{font-family:'Playfair Display',serif;font-style:italic;color:var(--rose);font-size:15.5px;margin:8px 0 10px;min-height:44px}
+.pbody details summary{cursor:pointer;color:var(--gold);font-size:14px;list-style:none;border-top:1px dashed rgba(201,195,224,.25);padding-top:10px}
+.pbody details summary::-webkit-details-marker{display:none}
+.pbody details p{color:var(--silver);font-size:14.5px;margin-top:8px}
+.ptopics{margin-top:12px;font-size:13.5px;color:var(--muted)}
+.ptopics b{color:var(--blue)}
+.badge-mono{position:absolute;right:14px;top:14px;z-index:2;background:linear-gradient(90deg,#8a2be2,#c71585);color:#fff;
+  font-size:10.5px;letter-spacing:.1em;padding:4px 10px;border-radius:12px}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.gal a{display:block;position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(212,175,55,.25)}
+.gal img{width:100%;height:210px;object-fit:cover;object-position:center 18%;transition:.4s;filter:sepia(.2)}
+.gal a:hover img{transform:scale(1.07);filter:none}
+.gal span{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent, rgba(15,10,25,.92));
+  color:#f3ecd8;font-size:13px;padding:16px 8px 8px;text-align:center}
+</style>
+
+<section id="poety">
+  <div class="wrap">
+    <div class="sec-head reveal on">
+      <div class="kicker">Раздел II</div>
+      <h2 class="serif">Поэты</h2>
+      <p>Десять имён курса 11 класса. Нажмите «Подробнее» — откроются биография, темы учебника и факт, который запомнит и учитель.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="pgrid">
+
+      <article class="poet reveal on">
+        <div class="photo fallback"><span class="pov">Символизм</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Valery Bryusov 1900s.jpg" alt="В. Я. Брюсов" onerror="imgFail(this)" style="display: none;">
+        <div class="mono">В.Б.</div><div class="pmono2">Валерий Брюсов</div><span class="pyears">1873–1924</span></div>
+        <div class="pbody">
+          <h3>Валерий Брюсов</h3>
+          <p class="pquote">«Юноша бледный со взором горящим!»</p>
+          <details><summary>Подробнее о поэте</summary>
+            <p><b>Кто он:</b> «мастер» и главный организатор русского символизма: редактор, издатель, переводчик — поэт-инженер новой поэзии.</p>
+            <p><b>Интересный факт:</b> первый сборник «Русские символисты» (1894) он почти целиком составил из собственных стихов и переводов, подписанных разными псевдонимами, — чтобы создать впечатление движения, которого ещё не было.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> формирование поэта; мотивы ранней лирики; образ города; «Юному поэту» как манифест символизма.</p>
+        </div>
+      </article>
+
+      <article class="poet reveal on">
+        <div class="photo fallback"><span class="pov">Символизм</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Konstantin Balmont 1900s.jpg" alt="К. Д. Бальмонт" onerror="imgFail(this)" style="display: none;">
+        <div class="mono">К.Б.</div><div class="pmono2">Константин Бальмонт</div><span class="pyears">1867–1942</span></div>
+        <div class="pbody">
+          <h3>Константин Бальмонт</h3>
+          <p class="pquote">«Я в этот мир пришёл, чтоб видеть Солнце…»</p>
+          <details><summary>Подробнее о поэте</summary>
+            <p><b>Кто он:</b> «певец солнца и стихий», самый музыкальный поэт эпохи; его звуки значили больше, чем смысл слов.</p>
+            <p><b>Интересный факт:</b> владел десятками языков и перевёл более двадцати; в 1908–1920-х записал свой голос на граммпластинку — до нас дошла запись живого голоса Серебряного века.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> идеи и образы творчества; «образ России»; эмиграция; мироощущение лирического героя.</p>
+        </div>
+      </article>
+
+      <article class="poet reveal on">
+        <div class="photo fallback"><span class="pov">Символизм</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Fyodor Sologub 1910s.jpg" alt="Ф. К. Сологуб" onerror="imgFail(this)" style="display: none;">
+        <div class="mono">Ф.С.</div><div class="pmono2">Фёдор Сологуб</div><span class="pyears">1863–1927</span></div>
+        <div class="pbody">
+          <h3>Фёдор Сологуб</h3>
+          <p class="pquote">«Мы — пленённые звери…»</p>
+          <details><summary>Подробнее о поэте</summary>
+            <p><b>Кто он:</b> поэт «двойного мира»: серой реальности и второй, изящной реальности мечты; настоящее имя — Фёдор Кузьмич Тетерников (проверьте себя в игре «Имя и псевдоним»).</p>
+            <p><b>Интересный факт:</b> роман «Мелкий бес» ходил в рукописных списках десять лет, прежде чем увидел свет в 1907 году, — и мгновенно стал культовым.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> мотив двойничества и пленённого сознания; «полярный» мир мечты; мелодика стиха.</p>
+        </div>
+      </article>
+
+      <article class="poet reveal on">
+        <div class="photo fallback"><span class="pov">Символизм</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Andrei Bely 1910s.jpg" alt="Андрей Белый" onerror="imgFail(this)" style="display: none;">
+        <div class="mono">А.Б.</div><div class="pmono2">Андрей Белый</div><span class="pyears">1880–1934</span></div>
+        <div class="pbody">
+          <h3>Андрей Белый</h3>
+          <p class="pquote">«Солнце! Солнце! Солнце! // Я в сердце солнце!»</p>
+          <details><summary>Подробнее о поэте</summary>
+            <p><b>Кто он:</b> Борис Николаевич Бугаев — теоретик символизма, «свисток эпохи»; романы «Серебряный голубь» и «Петербург».</p>
+            <p><b>Интересный факт:</b> Белый считал каждое стихотворение «музыкальной задачей»: он записывал стихи, как партитуры, обозначая ритм и рифму на слух.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> образ России («Русь», «Родина») в лирике; ритмическое новаторство; «Петербург» как симфония города.</p>
+        </div>
+      </article>
+
+      <article class="poet reveal on">
+        <div class="photo"><span class="pov">Предтеча акмеизма</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Innokenty Annensky.jpg" alt="И. Ф. Анненский" onerror="imgFail(this)">
+        <div class="mono">И.А.</div><div class="pmono2">Иннокентий Анненский</div><span class="pyears">1855–1909</span></div>
+        <div class="pbody">
+          <h3>Иннокентий Анненский</h3>
+          <p class="pquote">«Среди миров, в мерцании светил…»</p>
+          <details><summary>Подробнее о поэте</summary>
+            <p><b>Кто он:</b> «тихий классик» эпохи: филолог-классик, переводчик Эсхила и Еврипида, поэт «Тихих песен» и «Кипарисового ларца».</p>
+            <p><b>Интересный факт:</b> он был директором Царскосельской гимназии, где учился гимназист Гумилёв; умер у Царскосельского вокзала — узнав о снятии с должности.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> тема тоски и узнавания; лирическая ирония; влияние на акмеистов.</p>
+        </div>
+      </article>
+
+      <article class="poet reveal on">
+        <div class="photo fallback"><span class="pov">Акмеизм</span><span class="badge-mono">Монографическая тема</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Nikolay Gumilev 1910s.jpg" alt="Н. С. Гумилёв" onerror="imgFail(this)" style="display: none;">
+        <div class="mono">Н.Г.</div><div class="pmono2">Николай Гумилёв</div><span class="pyears">1886–1921</span></div>
+        <div class="pbody">
+          <h3>Николай Гумилёв</h3>
+          <p class="pquote">«Изысканный бродит жираф…»</p>
+          <details open=""><summary>Подробнее о поэте</summary>
+            <p><b>Кто он:</b> вождь акмеизма, «Цеха поэтов», путешественник (дважды в Абиссинии), поэт-воин; книги «Чужое небо», «Колчан», «Огненный столп».</p>
+            <p><b>Интересный факт:</b> расстрелян в августе 1921 года; «Жираф» посвящён Анне Горенко — будущей Ахматовой, которая прочитала стихотворение по-особому: как пародию на утешение.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> акмеистическая ясность; героическое в лирике; экзотический мир «Жирафа»; гумилёвская школа мастерства.</p>
+        </div>
+      </article>
+
+      <article class="poet reveal on">
+        <div class="photo fallback"><span class="pov">Эгофутуризм</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Igor Severyanin 1918.jpg" alt="И. Северянин" onerror="imgFail(this)" style="display: none;">
+        <div class="mono">И.С.</div><div class="pmono2">Игорь Северянин</div><span class="pyears">1887–1941</span></div>
+        <div class="pbody">
+          <h3>Игорь Северянин</h3>
+          <p class="pquote">«Я, гений Игорь-Северянин, / Своей победой упоён…»</p>
+          <details><summary>Подробнее о поэте</summary>
+            <p><b>Кто он:</b> «король поэтов» 1918 года (голосованием обошёл Блока и Маяковского); настоящее имя — Игорь Васильевич Лотарёв.</p>
+            <p><b>Интересный факт:</b> его «свержение» с трона произошло на том же вечере, через несколько месяцев: публика решила, что «король» слишком себялюбив. Эпоха прощала звёздам всё — кроме скучности.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> эгофутуризм; новаторство слова и интонации; «ананасы в шампанском» как культурный миф.</p>
+        </div>
+      </article>
+
+      <article class="poet reveal on">
+        <div class="photo fallback"><span class="pov">Постсимволизм</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Vladislav Khodasevich 1920s.jpg" alt="В. Ф. Ходасевич" onerror="imgFail(this)" style="display: none;">
+        <div class="mono">В.Х.</div><div class="pmono2">Владислав Ходасевич</div><span class="pyears">1886–1939</span></div>
+        <div class="pbody">
+          <h3>Владислав Ходасевич</h3>
+          <p class="pquote">«Я, я, я. Что за дикое слово!»</p>
+          <details><summary>Подробнее о поэте</summary>
+            <p><b>Кто он:</b> поэт «Тяжёлой лиры» и «Европейской ночи», эмигрант с 1922 года; автор знаменитой книги воспоминаний «Некрополь».</p>
+            <p><b>Интересный факт:</b> за свою жизнь успел побыть символистом, пушкинцем и «поэтом завершённой эпохи»: его «Перед зеркалом» — разговор с собственной душой в форме дантовского эпиграфа.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> «постсимволизм»; тема двойника; философская лирика «Тяжёлой лиры».</p>
+        </div>
+      </article>
+
+      <article class="poet reveal on">
+        <div class="photo fallback"><span class="pov">Символизм</span><span class="badge-mono">Монографическая тема</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Alexander Blok 1910s.jpg" alt="А. А. Блок" onerror="imgFail(this)" style="display: none;">
+        <div class="mono">А.Б.</div><div class="pmono2">Александр Блок</div><span class="pyears">1880–1921</span></div>
+        <div class="pbody">
+          <h3>Александр Блок</h3>
+          <p class="pquote">«Ночь, улица, фонарь, аптека…»</p>
+          <details><summary>Подробнее о поэте</summary>
+            <p><b>Кто он:</b> центральный поэт Серебряного века: «Стихи о Прекрасной Даме», «Незнакомка», «Двенадцать», «Роза и крест»; голос эпохи и её совесть.</p>
+            <p><b>Интересный факт:</b> «Ночь, улица, фонарь, аптека» (1912) — жемчужина позднего Блока, цикла «Страшный мир»: замкнутый круг из пяти существительных стал абсолютным образом безысходности.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> «Страшный мир»; тема России; «Незнакомка»; мотив пути и круга.</p>
+        </div>
+      </article>
+
+      <article class="poet reveal on">
+        <div class="photo fallback"><span class="pov">Акмеизм</span><span class="badge-mono">Монографическая тема</span><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Anna Akhmatova 1922.jpg" alt="А. А. Ахматова" onerror="imgFail(this)" style="display: none;">
+        <div class="mono">А.А.</div><div class="pmono2">Анна Ахматова</div><span class="pyears">1889–1966</span></div>
+        <div class="pbody">
+          <h3>Анна Ахматова</h3>
+          <p class="pquote">«Я научилась просто, мудро жить…»</p>
+          <details><summary>Подробнее о поэте</summary>
+            <p><b>Кто она:</b> настоящая фамилия — Горенко; самая читаемая поэтесса эпохи: «Вечер» (1914), «Чётки» (1914), «Белая стая» (1917), «Подорожник» (1921).</p>
+            <p><b>Интересный факт:</b> «Реквием» писала в 1935–1940 годах и хранила в памяти и записях близких: в СССР его впервые напечатали только в 1987-м, через двадцать один год после смерти автора.</p>
+          </details>
+          <p class="ptopics"><b>Темы курса:</b> любовная лирика; «Реквием» — историческая память; ахматовская деталь.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="galereya">
+  <div class="wrap">
+    <div class="sec-head reveal on">
+      <div class="kicker">Раздел II, продолжение</div>
+      <h2 class="serif">Галерея портретов</h2>
+      <p>Портреты эпохи (фотоархив). Нажмите на портрет — откроется в полном размере. При отсутствии интернета вместо фотографии вы увидите изящный вензель с инициалами.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="gal reveal on">
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Valery%20Bryusov%201900s.jpg?width=800" target="_blank" rel="noopener" style="background: linear-gradient(135deg, rgb(42, 33, 72), rgb(58, 45, 99));"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Valery Bryusov 1900s(1).jpg" alt="Брюсов" onerror="imgFail2(this)" style="display: none;"><span style="padding: 16px 8px 8px;">Валерий Брюсов</span></a>
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Konstantin%20Balmont%201900s.jpg?width=800" target="_blank" rel="noopener" style="background: linear-gradient(135deg, rgb(42, 33, 72), rgb(58, 45, 99));"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Konstantin Balmont 1900s(1).jpg" alt="Бальмонт" onerror="imgFail2(this)" style="display: none;"><span style="padding: 16px 8px 8px;">Константин Бальмонт</span></a>
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Fyodor%20Sologub%201910s.jpg?width=800" target="_blank" rel="noopener" style="background: linear-gradient(135deg, rgb(42, 33, 72), rgb(58, 45, 99));"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Fyodor Sologub 1910s(1).jpg" alt="Сологуб" onerror="imgFail2(this)" style="display: none;"><span style="padding: 16px 8px 8px;">Фёдор Сологуб</span></a>
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Andrei%20Bely%201910s.jpg?width=800" target="_blank" rel="noopener" style="background: linear-gradient(135deg, rgb(42, 33, 72), rgb(58, 45, 99));"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Andrei Bely 1910s(1).jpg" alt="Белый" onerror="imgFail2(this)" style="display: none;"><span style="padding: 16px 8px 8px;">Андрей Белый</span></a>
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Innokenty%20Annensky.jpg?width=800" target="_blank" rel="noopener"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Innokenty Annensky(1).jpg" alt="Анненский" onerror="imgFail2(this)"><span>Иннокентий Анненский</span></a>
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Nikolay%20Gumilev%201910s.jpg?width=800" target="_blank" rel="noopener" style="background: linear-gradient(135deg, rgb(42, 33, 72), rgb(58, 45, 99));"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Nikolay Gumilev 1910s(1).jpg" alt="Гумилёв" onerror="imgFail2(this)" style="display: none;"><span style="padding: 16px 8px 8px;">Николай Гумилёв</span></a>
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Igor%20Severyanin%201918.jpg?width=800" target="_blank" rel="noopener" style="background: linear-gradient(135deg, rgb(42, 33, 72), rgb(58, 45, 99));"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Igor Severyanin 1918(1).jpg" alt="Северянин" onerror="imgFail2(this)" style="display: none;"><span style="padding: 16px 8px 8px;">Игорь Северянин</span></a>
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Vladislav%20Khodasevich%201920s.jpg?width=800" target="_blank" rel="noopener" style="background: linear-gradient(135deg, rgb(42, 33, 72), rgb(58, 45, 99));"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Vladislav Khodasevich 1920s(1).jpg" alt="Ходасевич" onerror="imgFail2(this)" style="display: none;"><span style="padding: 16px 8px 8px;">Владислав Ходасевич</span></a>
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Blok%201910s.jpg?width=800" target="_blank" rel="noopener" style="background: linear-gradient(135deg, rgb(42, 33, 72), rgb(58, 45, 99));"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Alexander Blok 1910s(1).jpg" alt="Блок" onerror="imgFail2(this)" style="display: none;"><span style="padding: 16px 8px 8px;">Александр Блок</span></a>
+      <a href="https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20Akhmatova%201922.jpg?width=800" target="_blank" rel="noopener" style="background: linear-gradient(135deg, rgb(42, 33, 72), rgb(58, 45, 99));"><img src="./Поэты Серебряного века — учебная страница для 11 класса_files/Anna Akhmatova 1922(1).jpg" alt="Ахматова" onerror="imgFail2(this)" style="display: none;"><span style="padding: 16px 8px 8px;">Анна Ахматова</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ---------- TEXTS ---------- */
+.txt{background:linear-gradient(160deg,var(--panel) 0%, var(--panel2) 100%);border:1px solid rgba(201,195,224,.2);
+  border-radius:16px;padding:26px 28px;margin:18px 0}
+.txt h3{font-family:'Playfair Display',serif;font-size:23px;color:#f6efdd}
+.txt .who{color:var(--gold);font-size:13.5px;letter-spacing:.06em;margin:2px 0 12px}
+.txt .poem{font-family:'Playfair Display',serif;font-size:17.5px;font-style:italic;color:#f2ecdd;
+  background:rgba(0,0,0,.18);border-left:3px solid var(--gold);padding:16px 20px;border-radius:0 12px 12px 0;white-space:pre-line;margin:10px 0 14px}
+.analiz{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+@media(max-width:760px){.analiz{grid-template-columns:1fr}}
+.analiz .cell{background:rgba(255,255,255,.035);border-radius:10px;padding:13px 16px}
+.analiz .cell b{color:var(--gold2);display:block;font-size:13.5px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.analiz .cell p, .txt p.k{color:var(--silver);font-size:15px}
+.txt p.k{margin-top:12px;color:#e8e0f8}
+.mrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.mbtn{display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border-radius:22px;font-size:13.5px;text-decoration:none;
+  border:1px solid rgba(126,168,216,.5);color:#bcd4ef;transition:.25s}
+.mbtn.gold{border-color:rgba(212,175,55,.55);color:var(--gold2)}
+.mbtn:hover{background:rgba(212,175,55,.14)}
+.cmp{background:linear-gradient(120deg, rgba(126,168,216,.14), rgba(217,138,148,.12));
+  border:1px solid rgba(126,168,216,.4);border-radius:16px;padding:24px 26px;margin:26px 0}
+.cmp h3{font-family:'Playfair Display',serif;color:#cfe3f7;font-size:22px}
+.cmp table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+.cmp td,.cmp th{border:1px solid rgba(201,195,224,.25);padding:10px 12px;text-align:left;color:var(--silver)}
+.cmp th{background:rgba(126,168,216,.14);color:#cfe3f7}
+</style>
+
+<section id="teksty">
+  <div class="wrap">
+    <div class="sec-head reveal on">
+      <div class="kicker">Раздел III</div>
+      <h2 class="serif">Тексты и комментарии</h2>
+      <p>Одиннадцать фрагментов программы. Каждый разбор ведётся по единой схеме: <b>образ — композиция — звукопись и деталь — вывод</b>. К каждому тексту — кнопка «Послушать» (аудио в Медиатеке и внешние записи) и подсказка для семинара.</p>
+      <div class="divider"></div>
+    </div>
+
+    <article class="txt reveal on">
+      <h3>«Юному поэту»</h3><div class="who">В. Я. Брюсов, 1896</div>
+      <div class="poem">Юноша бледный со взором горящим!
+Ныне даю я тебе три завета:
+Первый прими: не живи настоящим,
+Только грядущее — область поэта.
+Помни второй: никому не сочувствуй,
+Сам же себя полюби беспредельно.
+Третий храни: поклоняйся искусству,
+Только ему, безраздумно, бесцельно.
+Юноша бледный со взором смущённым!
+Если ты примешь моих три завета,
+Молча паду я бойцом побеждённым,
+Зная, что в мире оставлю поэта.</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>Три «завета» строят образ художника, который живёт не «сегодняшним днём», а вечностью искусства. «Юноша бледный» — образ-символ преемственности поколений.</p></div>
+        <div class="cell"><b>Композиция</b><p>Кольцо: строфа «заветов» замыкается обращением с другой интонацией («смущённый» — вместо «горящего»). Поэт сам выпадает из вечности, передав её младшему.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>Паузы и точность глаголов («прими», «помни», «храни») создают торжественность заповеди; контраст «горящий — смущённый» держит всю драму текста.</p></div>
+        <div class="cell"><b>Вывод</b><p>Перед нами поэтический манифест символизма: искусство выше жизни, а жизнь поэта — лишь средство для «ярко-певучих стихов».</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2+%D0%AE%D0%BD%D0%BE%D0%BC%D1%83+%D0%BF%D0%BE%D1%8D%D1%82%D1%83+%D1%81%D1%82%D0%B8%D1%85%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B0%D1%83%D0%B4%D0%B8%D0%BE" target="_blank" rel="noopener">▶ Послушать</a>
+        <a class="mbtn" href="https://ru.wikisource.org/wiki/%D0%AE%D0%BD%D0%BE%D0%BC%D1%83_%D0%BF%D0%BE%D1%8D%D1%82%D1%83_(%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2)" target="_blank" rel="noopener">Текст целиком — Викитека</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Я в этот мир пришёл, чтоб видеть Солнце…»</h3><div class="who">К. Д. Бальмонт, 1903</div>
+      <div class="poem">Я в этот мир пришёл, чтоб видеть Солнце
+И синий кругозор.
+Я в этот мир пришёл, чтоб видеть Солнце
+И выси гор.
+
+Я в этот мир пришёл, чтоб видеть Море
+И пёстрый цвет долин.
+Я заключил миры в едином взоре,
+Я властелин.
+
+[...]
+
+Я в этот мир пришёл, чтоб видеть Солнце,
+А если день погас,
+Я буду петь… Я буду петь о Солнце
+В предсмертный час!</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>Лирический герой — «властелин», для которого мир существует, чтобы быть увиденным и пропетым. Солнце — не только светило, а образ-символ света и творческой свободы.</p></div>
+        <div class="cell"><b>Композиция</b><p>Анафора «Я в этот мир пришёл» собирает стихотворение в заклинание; финальный возврат к первой строке — кольцо, в котором «предсмертный час» не отменяет, а подтверждает праздник.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>Аллитерации на «с» («чтоб видеть Солнце», «синий») превращают текст в музыкальный поток — знаменитая «звукопись Бальмонта».</p></div>
+        <div class="cell"><b>Вывод</b><p>Эстетство символизма достигает предела: даже смерть — материал для песни. Это ключ к пониманию всего раннего Бальмонта.</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82+%D0%AF+%D0%B2+%D1%8D%D1%82%D0%BE%D1%82+%D0%BC%D0%B8%D1%80+%D0%BF%D1%80%D0%B8%D1%88%D1%91%D0%BB+%D1%87%D1%82%D0%BE%D0%B1+%D0%B2%D0%B8%D0%B4%D0%B5%D1%82%D1%8C+%D0%A1%D0%BE%D0%BB%D0%BD%D1%86%D0%B5" target="_blank" rel="noopener">▶ Послушать</a>
+        <a class="mbtn" href="https://www.culture.ru/literature/poems" target="_blank" rel="noopener">Портрет поэта — Культура.РФ</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Мы — пленённые звери» (фрагмент)</h3><div class="who">Ф. К. Сологуб, 1896</div>
+      <div class="poem">Мы — пленённые звери,
+Голосов наших слышно не будет.
+Мы — пленённые звери,
+Мы живём в стенах стылых и мглистых.
+[…]</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>Сологуб строит текст на зеркальной симметрии: человек и зверь в клетке одного человеческого мира. Пленённость — не бытовая, а метафизическая: пленён и тот, кто поймал.</p></div>
+        <div class="cell"><b>Композиция</b><p>Анафора «Мы — пленённые звери» даёт тексту заклинательный ритм; в полном стихотворении вторая половина покажет, что даже «затейная» неволя остаётся неволей — предел мечты о второй реальности упирается в ту же клетку.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>«Стылых и мглистых» — эпитеты-ощущения; замков и засовов «скрип» звучит как слуховой образ несвободы.</p></div>
+        <div class="cell"><b>Вывод</b><p>Тёмная лирика Сологуба готовит тему «Страшного мира» Блока: модернизм не только о празднике красоты, но и о несвободе человека.</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%A1%D0%BE%D0%BB%D0%BE%D0%B3%D1%83%D0%B1+%D0%9C%D1%8B+%D0%BF%D0%BB%D0%B5%D0%BD%D1%91%D0%BD%D0%BD%D1%8B%D0%B5+%D0%B7%D0%B2%D0%B5%D1%80%D0%B8" target="_blank" rel="noopener">▶ Послушать</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Русь»</h3><div class="who">Андрей Белый, 1908</div>
+      <div class="poem">[Фрагмент]
+Русь моя,
+Жизнь моя,
+Вместе ль нам маяться?
+[…]</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>Русь у Белого — не идиллия и не экзотика, а «жена» и «жизнь» одновременно: образ, в котором любовное обращение сращено с болью. Россия предстаёт и мифом, и живой участью поэта.</p></div>
+        <div class="cell"><b>Композиция</b><p>Короткие строки, вопросы-повторы и паузы — стихотворение держится на ритме вопрошания: каждый «вместе ль нам маяться?» звучит как колокол.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>Ритмическое новаторство: Белый записывал стихи как партитуры; звук «м», «ч», «т» создает густую тишину и шелест эпохи.</p></div>
+        <div class="cell"><b>Вывод</b><p>В «Руси» символизм встречается с темой России, которой будет жить вся литература XX века — от «Костра» Блока до «Реквиема» Ахматовой.</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9+%D0%91%D0%B5%D0%BB%D1%8B%D0%B9+%D0%A0%D1%83%D1%81%D1%8C+%D1%81%D1%82%D0%B8%D1%85" target="_blank" rel="noopener">▶ Послушать</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Среди миров»</h3><div class="who">И. Ф. Анненский, 1909</div>
+      <div class="poem">Среди миров, в мерцании светил
+Одной Звезды я повторяю имя…
+Не потому, чтоб я Её любил,
+А потому, что я с другими тоскую.</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>Повторяемое имя Звезды — свет, для которого важно не «любить», а «тосковать» вместе с тоскующими; в развёртке стихотворения этот свет оказывается предлогом к разговору о подлинной общности людей.</p></div>
+        <div class="cell"><b>Композиция</b><p>Анненский строит строфу как философский парадокс: имя повторяется не от любви, а от тоски по общности; дальше текст перевернёт и это утешение — прощанием с иллюзией единения.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>Мерцание светаил: аллитерации «з», «с» повторяют «звёздную» текстуру; словесная деталь «одной» подчёркивает единственность объекта.</p></div>
+        <div class="cell"><b>Вывод</b><p>«Среди миров» показывает «тихий» полюс модернизма: не бунт и не праздник, а философская тоска, из которой вырос целый пласт позднейшей поэзии.</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%90%D0%BD%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9+%D0%A1%D1%80%D0%B5%D0%B4%D0%B8+%D0%BC%D0%B8%D1%80%D0%BE%D0%B2" target="_blank" rel="noopener">▶ Послушать</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Перед зеркалом»</h3><div class="who">В. Ф. Ходасевич, 1919</div>
+      <div class="poem">[Фрагмент]
+Я, я, я. Что за дикое слово!
+Неужели вон тот человек […]
+— тот, кто в стихотворении «Перед зеркалом»
+говорит с собственной душой перед зеркалом.</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>Зеркало — классический образ-символ самопознания; перед ним сплетаются земная девушка, вечная «Дева» (душа) и ангел, который «смотрит в ту же сторону, что и мы».</p></div>
+        <div class="cell"><b>Композиция</b><p>Дантовский эпиграф («Ubi solitudinem faciunt, pacem appellant» — «Где делают пустыню, называют это миром») задаёт полемику с Блоком: Ходасевич спорит не со временем, а со «спокойствием» души.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>Повтор «я, я, я» — редчайшая в лирике форма аутокатабазиса; деталь «Дева» соединяет земную любовь с вечным женским началом.</p></div>
+        <div class="cell"><b>Вывод</b><p>«Перед зеркалом» — итог целой эпохи: символизм, встречающийся с собой в зеркале, прощается с собою сам.</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%A5%D0%BE%D0%B4%D0%B0%D1%81%D0%B5%D0%B2%D0%B8%D1%87+%D0%9F%D0%B5%D1%80%D0%B5%D0%B4+%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%BE%D0%BC" target="_blank" rel="noopener">▶ Послушать</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Жираф»</h3><div class="who">Н. С. Гумилёв, 1907</div>
+      <div class="poem">Сегодня, я вижу, особенно грустен твой взгляд,
+И руки особенно тонки, колени обняв.
+Послушай: далёко, далёко, на озере Чад
+Изысканный бродит жираф.
+[…]</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>Жираф — центральный образ акмеистической «живописности»: экзотический, цветной, изящный. Он «бродит» не в Африке, а в воображении — как лекарство от грусти адресата.</p></div>
+        <div class="cell"><b>Композиция</b><p>Вторая строфа поворачивает образ: «Но ты слишком долго сидела и грустила…» — рассказчик всё больше похож на птицу-сказительницу. Финальный повтор «смотри — жираф» закольцовывает текст как заклинание против тоски.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>«Кровавый месяц» и «таинственные папирусы» — детали-декорации; женская рифма «обняв — Чад» создаёт тёплую, живописную мелодию.</p></div>
+        <div class="cell"><b>Вывод</b><p>«Жираф» — ранний манифест акмеизма: красота реального мира способна утешить; но Ахматова слышала в стихотворении пародию на утешителя — и в этом её «обратное чтение» есть ваш сопоставительный ход с «Незнакомкой».</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%93%D1%83%D0%BC%D0%B8%D0%BB%D1%91%D0%B2+%D0%96%D0%B8%D1%80%D0%B0%D1%84" target="_blank" rel="noopener">▶ Послушать</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Эпилог» (фрагмент)</h3><div class="who">И. Северянин, 1905</div>
+      <div class="poem">Я, гений Игорь-Северянин,
+Своей победой упоён:
+[…]</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>«Я — гений» — самый громкий образ-символ эгофутуризма; он превращает биографию поэта в спектакль, где публика — его творение.</p></div>
+        <div class="cell"><b>Композиция</b><p>«Эпилог» — как бы занавес: поэты эпохи любили объявлять о своём финале заранее, пока публика ещё не устала.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>Нарочито «роскошные» рифмы и неологизмы — игра слов как шоковая тактика эгофутуризма; интонация почти гимна создаёт эффект автопортрета на пьедестале.</p></div>
+        <div class="cell"><b>Вывод</b><p>За напыщенностью «гения» скрывается тревога эпохи: а если праздник закончится? Ответ дал 1918 год: «короля» свергнут не конкуренты, а публика.</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D1%8F%D0%BD%D0%B8%D0%BD+%D0%AF+%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9+%D0%98%D0%B3%D0%BE%D1%80%D1%8C+%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D1%8F%D0%BD%D0%B8%D0%BD" target="_blank" rel="noopener">▶ Послушать</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Ночь, улица, фонарь, аптека»</h3><div class="who">А. А. Блок, 1912</div>
+      <div class="poem">Ночь, улица, фонарь, аптека,
+Бессмысленный и тусклый свет.
+Живи ещё хоть четверть века —
+Всё будет так. Исхода нет.
+
+Умрёшь — начнёшь опять сначала,
+И повторится всё, как встарь:
+Ночь, ледяная рябь канала,
+Аптека, улица, фонарь.</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>Пять существительных первой строки образуют застывший мир; кольцевая композиция говорит: жизнь — не сюжет, а повторение. Это образ «Страшного мира» зрелого Блока.</p></div>
+        <div class="cell"><b>Композиция</b><p>Идеальное кольцо: финальная строфа зеркально перевёрнута («аптека, улица, фонарь») — само повторение жизни закодировано в порядке слов.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>«Ледяная рябь канала» — деталь-холод; стихотворение почти лишено звука, потому что его «мир» застыл в зеркальной последовательности.</p></div>
+        <div class="cell"><b>Вывод</b><p>Против «кольца» поэт может противопоставить только «путь» — эту мысль Блок разовьёт в стихотворении «Я — Гамлет, хладнокровный…» и в «Розе и кресте».</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%91%D0%BB%D0%BE%D0%BA+%D0%9D%D0%BE%D1%87%D1%8C+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D1%84%D0%BE%D0%BD%D0%B0%D1%80%D1%8C+%D0%B0%D0%BF%D1%82%D0%B5%D0%BA%D0%B0" target="_blank" rel="noopener">▶ Послушать</a>
+        <a class="mbtn" href="https://www.youtube.com/results?search_query=%D0%91%D0%BB%D0%BE%D0%BA+%D1%87%D0%B8%D1%82%D0%B0%D0%B5%D1%82+%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C" target="_blank" rel="noopener">Записи голоса Блока</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Незнакомка» (фрагмент)</h3><div class="who">А. А. Блок, 1906</div>
+      <div class="poem">По вечерам над ресторанами
+Горячий воздух дик и глух,
+И правит окоченевшими
+Сонными окованными окнами.
+[…]
+
+И веют древними поверьями
+Её упругие шелка,
+И шляпа с траурными перьями,
+И в кольцах узкая рука.</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>«Незнакомка» — образ-символ на грани двух миров: она является и в грязном ресторане, и в «древних поверьях». Двумирность — главное свойство символистского образа.</p></div>
+        <div class="cell"><b>Композиция</b><p>Стихотворение построено на чередовании «низкого» (ресторан, лакеи, пьяницы) и «высокого» (древние поверья, шелка, кольца). Первая строфа заставляет мир живым — вторая угрожает ему призраком.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>Сонорные и шипящие («дик и глух», «окоченевшими») дают ощущение духоты; деталь «шляпа с траурными перьями» — единственная «твёрдая» примета героини.</p></div>
+        <div class="cell"><b>Вывод</b><p>«Незнакомка» — эталон многозначности символа: её невозможно «перевести» без потерь. Сравните её с жирафом Гумилёва в сопоставительном блоке ниже.</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%91%D0%BB%D0%BE%D0%BA+%D0%9D%D0%B5%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D0%BA%D0%B0" target="_blank" rel="noopener">▶ Послушать</a>
+        <a class="mbtn" href="https://ru.wikisource.org/wiki/%D0%9D%D0%B5%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D0%BA%D0%B0_(%D0%91%D0%BB%D0%BE%D0%BA)" target="_blank" rel="noopener">Текст целиком — Викитека</a>
+      </div>
+    </article>
+
+    <article class="txt reveal on">
+      <h3>«Я научилась просто, мудро жить…» (фрагмент)</h3><div class="who">А. А. Ахматова, 1940</div>
+      <div class="poem">Я научилась просто, мудро жить,
+Смотреть на небо и молиться вечером…
+[…]</div>
+      <div class="analiz">
+        <div class="cell"><b>Образ</b><p>Ахматова строит образ на равновесии: простота жизни и «излишнее утомленье» — формула человека, пережившего страшные годы, но сохранившего достоинство.</p></div>
+        <div class="cell"><b>Композиция</b><p>Короткие строки, «женские» рифмы; в третьей строке — пауза, которую создают умолчание и перечисление простых дел.</p></div>
+        <div class="cell"><b>Звукопись и деталь</b><p>«Тёмная вода» смягчается — деталь-милость; ахматовская «деталь» (вода, небо, вечерняя молитва) всегда почти беззвучна.</p></div>
+        <div class="cell"><b>Вывод</b><p>Стихотворение поздней Ахматовой показывает, куда уходит «эстетика эпохи»: из праздника красоты — в стоическое достоинство.</p></div>
+      </div>
+      <div class="mrow">
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%90%D1%85%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0+%D0%AF+%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D0%BB%D0%B0%D1%81%D1%8C+%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE+%D0%BC%D1%83%D0%B4%D1%80%D0%BE+%D0%B6%D0%B8%D1%82%D1%8C" target="_blank" rel="noopener">▶ Послушать</a>
+      </div>
+      <p style="font-size:12.5px;color:var(--muted);margin-top:8px">⚠️ Произведения А. А. Ахматовой охраняются авторским правом (до 2037 г.) — на странице приведено краткое цитирование с указанием источника, полное прочтение откройте в собраниях сочинений или в рекомендованных изданиях.</p>
+    </article>
+
+    <div class="cmp reveal on">
+      <h3>Сопоставительный ход: «Жираф» Гумилёва ↔ «Незнакомка» Блока</h3>
+      <p style="color:var(--silver);margin-top:6px">Оба текста построены на появлении <b>чужого мира</b> посреди серой реальности. Но способы различны — и в этом различии видны эстетики двух направлений.</p>
+      <table>
+        <tbody><tr><th>Критерий</th><th>«Жираф» (акмеизм)</th><th>«Незнакомка» (символизм)</th></tr>
+        <tr><td>Природа чуда</td><td>Живописная деталь: экзотика, цвет, пластика — чудо реального мира, добываемое мастерством</td><td>Фантасмагория: чудо вторгается из невидимого мира, противостоящего пошлому</td></tr>
+        <tr><td>Функция образа</td><td>Лекарство от тоски — красота как утешение</td><td>Маска вечности — красота как обман и спасение одновременно</td></tr>
+        <tr><td>Голос лирического героя</td><td>Рассказчик-сказочник, «утешитель»</td><td>Спящий среди пошлого мира, «пьяница с глазами кроликов»</td></tr>
+        <tr><td>Итог чтения</td><td>Красота убеждает: «смотри — жираф»</td><td>Красота ускользает: «спасение» не гарантировано никому</td></tr>
+      </tbody></table>
+      <p style="font-size:14px;color:var(--muted);margin-top:10px">Используйте эту таблицу на семинаре и при подготовке к сопоставительным заданиям 5 и 10 ЕГЭ.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ---------- MEDIA ---------- */
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.mcard{background:linear-gradient(160deg,var(--panel) 0%, var(--panel2) 100%);border:1px solid rgba(126,168,216,.3);
+  border-radius:14px;padding:18px 20px;transition:.3s}
+.mcard:hover{transform:translateY(-4px);border-color:var(--blue)}
+.mcard .ic{font-size:26px;margin-bottom:6px;display:block}
+.mcard h4{font-size:16.5px;color:#f2ecdd;margin-bottom:6px}
+.mcard p{font-size:14px;color:var(--muted);margin-bottom:12px}
+.mtag{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+/* ---------- GAMES & QUIZ ---------- */
+.game{background:linear-gradient(160deg,var(--panel) 0%, var(--panel2) 100%);border:1px solid rgba(217,138,148,.3);
+  border-radius:16px;padding:24px 26px;margin:20px 0}
+.game h3{font-family:'Playfair Display',serif;color:var(--rose);font-size:21px}
+.game .hint{color:var(--muted);font-size:14px;margin:6px 0 14px}
+.opt{display:inline-block;margin:4px;padding:8px 16px;border-radius:20px;border:1px solid rgba(201,195,224,.35);
+  background:rgba(255,255,255,.03);color:var(--silver);cursor:pointer;font-size:14.5px;transition:.2s;user-select:none}
+.opt:hover{border-color:var(--gold);color:var(--gold2)}
+.opt.ok{background:rgba(143,206,155,.2);border-color:var(--green);color:var(--green)}
+.opt.no{background:rgba(217,138,148,.15);border-color:var(--rose);color:var(--rose)}
+.expl{margin-top:10px;font-size:14px;color:var(--blue);display:none}
+.chip{display:inline-block;margin:4px;padding:8px 14px;border-radius:18px;border:1px solid rgba(212,175,55,.45);
+  color:var(--gold2);cursor:pointer;font-size:14.5px;user-select:none}
+.chip.sel{background:var(--gold);color:#221a38}
+.dropzone{display:inline-block;margin:6px 6px 6px 0;padding:9px 18px;border-radius:20px;border:2px dashed rgba(126,168,216,.5);
+  color:var(--blue);font-size:14.5px;cursor:pointer}
+.gscore{margin-top:10px;color:var(--gold2);font-weight:600}
+/* method */
+.steps .step{display:flex;gap:16px;margin:16px 0;align-items:flex-start}
+.steps .num{flex:0 0 44px;height:44px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);
+  display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:20px}
+.steps p{color:var(--silver)}
+/* about */
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.grp{background:rgba(255,255,255,.03);border:1px solid rgba(201,195,224,.2);border-radius:12px;padding:16px 18px}
+.grp h4{color:var(--gold2);font-size:15.5px;margin-bottom:6px}
+.grp p{font-size:14px;color:var(--muted)}
+footer{margin-top:60px;padding:40px 20px;border-top:1px solid rgba(212,175,55,.25);text-align:center;color:var(--muted);font-size:14px}
+footer .orn{color:var(--gold);letter-spacing:.5em;margin-bottom:10px}
+.src{font-size:13px;color:var(--muted);text-align:left;max-width:760px;margin:18px auto 0}
+.src li{margin:4px 0}
+</style>
+
+<section id="media">
+  <div class="wrap">
+    <div class="sec-head reveal on">
+      <div class="kicker">Раздел IV</div>
+      <h2 class="serif">Медиатека эпохи</h2>
+      <p>Голоса и образы: записи и фильмы о поэтах Серебряного века. Кнопки открывают медиа во внешнем окне — нужен интернет.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="mgrid">
+      <div class="mcard reveal on"><span class="ic">🎙️</span><span class="mtag">Аудио</span>
+        <h4>Голос Бальмонта</h4>
+        <p>Сам поэт записал свои стихи на граммпластинку — редчайший случай «живого» голоса Серебряного века.</p>
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%91%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BD%D1%82+%D1%87%D0%B8%D1%82%D0%B0%D0%B5%D1%82+%D1%81%D0%B2%D0%BE%D0%B8+%D1%81%D1%82%D0%B8%D1%85%D0%B8" target="_blank" rel="noopener">Слушать запись</a></div>
+      <div class="mcard reveal on"><span class="ic">🎙️</span><span class="mtag">Аудио</span>
+        <h4>Голос Блока</h4>
+        <p>Сохранились фонографические записи чтения Блока (1920) — знаменитая глубокая, «колодезная» интонация.</p>
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%91%D0%BB%D0%BE%D0%BA+%D1%87%D0%B8%D1%82%D0%B0%D0%B5%D1%82+%D1%81%D0%B2%D0%BE%D0%B8+%D1%81%D1%82%D0%B8%D1%85%D0%B8+%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C" target="_blank" rel="noopener">Слушать запись</a></div>
+      <div class="mcard reveal on"><span class="ic">🎙️</span><span class="mtag">Аудио</span>
+        <h4>Ахматова читает свои стихи</h4>
+        <p>Авторские чтения Ахматовой — «сухой», экономный голос, точный документ поэтики детали.</p>
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%90%D1%85%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0+%D1%87%D0%B8%D1%82%D0%B0%D0%B5%D1%82+%D1%81%D0%B2%D0%BE%D0%B8+%D1%81%D1%82%D0%B8%D1%85%D0%B8" target="_blank" rel="noopener">Слушать записи</a></div>
+      <div class="mcard reveal on"><span class="ic">🎙️</span><span class="mtag">Аудио</span>
+        <h4>Гумилёв и Северянин — чтения и романсы</h4>
+        <p>Чтения актёров и авторские записи; романсы на стихи эпохи покажут «музыкальную» сторону поэзии.</p>
+        <a class="mbtn gold" href="https://www.youtube.com/results?search_query=%D0%93%D1%83%D0%BC%D0%B8%D0%BB%D1%91%D0%B2+%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D1%8F%D0%BD%D0%B8%D0%BD+%D1%81%D1%82%D0%B8%D1%85%D0%B8+%D0%B0%D1%83%D0%B4%D0%B8%D0%BE" target="_blank" rel="noopener">Слушать</a></div>
+      <div class="mcard reveal on"><span class="ic">🎬</span><span class="mtag">Видео</span>
+        <h4>Документальные фильмы о Серебряном веке</h4>
+        <p>Обзор эпохи, «Цех поэтов», «Бродячая собака», судьбы поэтов. Для внеклассного просмотра и семинара.</p>
+        <a class="mbtn" href="https://www.youtube.com/results?search_query=%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D1%8B%D0%B9+%D0%B2%D0%B5%D0%BA+%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9+%D1%84%D0%B8%D0%BB%D1%8C%D0%BC" target="_blank" rel="noopener">Смотреть подборку</a></div>
+      <div class="mcard reveal on"><span class="ic">🎬</span><span class="mtag">Видео</span>
+        <h4>«Бродячая собака»: легенда кафе</h4>
+        <p>История литературного кафе, где сталкивались Блок, Ахматова, Гумилёв и Северянин.</p>
+        <a class="mbtn" href="https://www.youtube.com/results?search_query=%D0%91%D1%80%D0%BE%D0%B4%D1%8F%D1%87%D0%B0%D1%8F+%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B0+%D0%BA%D0%B0%D1%84%D0%B5+%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9" target="_blank" rel="noopener">Смотреть</a></div>
+      <div class="mcard reveal on"><span class="ic">🎬</span><span class="mtag">Видео</span>
+        <h4>Ахматова и Гумилёв: судьбы двоих</h4>
+        <p>Фильмы о жизни двух поэтов-акмеистов: «Жираф» и «Реквием» в контексте биографий.</p>
+        <a class="mbtn" href="https://www.youtube.com/results?search_query=%D0%90%D1%85%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0+%D0%93%D1%83%D0%BC%D0%B8%D0%BB%D1%91%D0%B2+%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9+%D1%84%D0%B8%D0%BB%D1%8C%D0%BC" target="_blank" rel="noopener">Смотреть</a></div>
+      <div class="mcard reveal on"><span class="ic">🎨</span><span class="mtag">Визуальная эпоха</span>
+        <h4>«Мир искусства» и «Бродячая собака»</h4>
+        <p>Живопись и графика Серебряного века — Бенуа, Сомов, Альтман: как художники эпохи «одевали» поэзию.</p>
+        <a class="mbtn" href="https://www.culture.ru/s/search/?q=%D0%BC%D0%B8%D1%80+%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0" target="_blank" rel="noopener">Смотреть на Культура.РФ</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="igry">
+  <div class="wrap">
+    <div class="sec-head reveal on">
+      <div class="kicker">Раздел V</div>
+      <h2 class="serif">Игры</h2>
+      <p>Три интерактивных игры и викторина из двенадцати вопросов. Игры помогают вспомнить материал перед семинаром, викторина — проверить усвоение темы.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="game reveal on" id="game1">
+      <h3>Игра 1. Угадай поэта по строке</h3>
+      <p class="hint">Прочитайте строку-визитку и выберите, кому она принадлежит. После ответа — короткое пояснение.</p>
+      <div id="g1q"><p style="font-family:'Playfair Display',serif;font-style:italic;font-size:18px;color:#f2ecdd">«Быть может, всё в жизни лишь средство / для ярко-певучих стихов…»</p></div>
+      <div id="g1opts"><span class="opt">Валерий Брюсов</span><span class="opt">Александр Блок</span><span class="opt">Константин Бальмонт</span></div>
+      <div class="expl" id="g1expl" style="display: none;"></div>
+      <div class="gscore" id="g1score"></div>
+      <div class="mrow"><button class="opt" onclick="g1next()">Дальше →</button><button class="opt" onclick="g1reset()">Заново</button></div>
+    </div>
+
+    <div class="game reveal on" id="game2">
+      <h3>Игра 2. Сопоставь поэта и направление</h3>
+      <p class="hint">Выберите поэта, затем — направление. Цель: верно распределить семь имён.</p>
+      <div id="g2poets" style="margin-bottom:8px"><span class="chip">Валерий Брюсов</span><span class="chip">Константин Бальмонт</span><span class="chip">Андрей Белый</span><span class="chip">Александр Блок</span><span class="chip">Николай Гумилёв</span><span class="chip">Анна Ахматова</span><span class="chip">Игорь Северянин</span></div>
+      <div>
+        <span class="dropzone" onclick="g2place('sym')">Символизм</span>
+        <span class="dropzone" onclick="g2place('akm')">Акмеизм</span>
+        <span class="dropzone" onclick="g2place('fut')">Футуризм (эгофутуризм)</span>
+      </div>
+      <div class="gscore" id="g2score"></div>
+      <button class="opt" onclick="g2reset()">Заново</button>
+    </div>
+
+    <div class="game reveal on" id="game3">
+      <h3>Игра 3. Имя и псевдоним</h3>
+      <p class="hint">Соедините настоящие имена с псевдонимами: выберите имя, затем псевдоним.</p>
+      <div id="g3names"><span class="chip">Борис Николаевич Бугаев</span><span class="chip">Фёдор Кузьмич Тетерников</span><span class="chip">Игорь Васильевич Лотарёв</span><span class="chip">Анна Андреевна Горенко</span></div>
+      <div id="g3alias" style="margin-top:8px"><span class="chip">Андрей Белый</span><span class="chip">Фёдор Сологуб</span><span class="chip">Игорь Северянин</span><span class="chip">Анна Ахматова</span></div>
+      <div class="gscore" id="g3score"></div>
+      <button class="opt" onclick="g3reset()">Заново</button>
+    </div>
+  </div>
+</section>
+
+<section id="victorina">
+  <div class="wrap">
+    <div class="sec-head reveal on">
+      <div class="kicker">Раздел V, продолжение</div>
+      <h2 class="serif">Викторина: 12 вопросов</h2>
+      <p>Автоматическая проверка, подсказка «почему» к каждому ответу и итоговый вердикт по баллам.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="game reveal on" id="quiz">
+      <div id="qzq"><p style="font-weight:600;color:#f2ecdd;margin-bottom:8px">Вопрос 1 из 12. Кто автор манифеста символизма 1892 года «О причинах упада и о новых течениях в современной русской литературе»?</p></div><div id="qzopts"><span class="opt" data-idx="0">Д. С. Мережковский</span><span class="opt" data-idx="1">В. Я. Брюсов</span><span class="opt" data-idx="2">А. А. Блок</span></div>
+      <div class="expl" id="qzexpl" style="display: none;"></div>
+      <div class="gscore" id="qzscore"></div>
+      <div class="mrow"><button class="opt" onclick="qznext()">Дальше →</button><button class="opt" onclick="qzreset()">Заново</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="metodika">
+  <div class="wrap">
+    <div class="sec-head reveal on">
+      <div class="kicker">Раздел VI</div>
+      <h2 class="serif">Методика: как читать модернистское стихотворение</h2>
+      <p>Пять шагов анализа и восемь вопросов семинара — общий инструмент для всех текстов страницы.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="panel reveal steps on">
+      <div class="step"><div class="num">1</div><p><b>Услышать.</b> Прочтите стихотворение вслух. Модернистская поэзия живёт звуком: отмечайте, где текст «поёт», а где «говорит».</p></div>
+      <div class="step"><div class="num">2</div><p><b>Найти образ-символ.</b> Какой образ многозначен? («Прекрасная Дама», «Незнакомка», «жираф».) Попробуйте назвать три его возможных смысла.</p></div>
+      <div class="step"><div class="num">3</div><p><b>Проверить композицию.</b> Есть ли кольцо? Повтор? Контраст миров? Схема «образ — композиция» работает для любого текста страницы.</p></div>
+      <div class="step"><div class="num">4</div><p><b>Вслушаться в звукопись и найти деталь.</b> Какие звуки повторяются? Какая одна деталь несёт больше смысла, чем абзац объяснений?</p></div>
+      <div class="step"><div class="num">5</div><p><b>Сделать вывод о позиции автора.</b> Что поэт говорит о мире, человеке и назначении искусства? Сопоставьте с программой направления из таблицы раздела «Эпоха».</p></div>
+    </div>
+    <div class="panel reveal on" style="margin-top:22px">
+      <h3 class="serif">Восемь вопросов семинара</h3>
+      <p style="color:var(--silver)">
+        1. Почему «Юному поэту» считают манифестом символизма, а не просто стихотворением о наставнике?<br>
+        2. Чем образ-символ «Незнакомки» отличается от образа «жирафа»?<br>
+        3. Почему Сологуб называет людей «пленёнными зверями»? Оправдана ли такая метафора?<br>
+        4. Что общего и различного в «образе России» у Блока и Белого?<br>
+        5. Почему «Ночь, улица, фонарь, аптека» построена кольцом? Что «кодирует» порядок слов?<br>
+        6. Достиг ли Северянин своей цели — «гения»? Что изменилось бы, будь он скромнее?<br>
+        7. Почему Ахматова — акмеистка, но её поздняя лирика звучит за пределами «эстетики эпохи»?<br>
+        8. Какой из десяти поэтов ближе вам и почему? Обоснуйте с опорой на текст.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="oproekt">
+  <div class="wrap">
+    <div class="sec-head reveal on">
+      <div class="kicker">Раздел VII</div>
+      <h2 class="serif">О проекте</h2>
+      <p>Как устроена работа над страницей: четыре рабочие группы, правовая основа и источники.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="groups reveal on">
+      <div class="grp"><h4>Группа «Летописцы»</h4><p>Раздел «Эпоха»: лента времени, манифесты и направления, словарь понятий.</p></div>
+      <div class="grp"><h4>Группа «Биографы»</h4><p>Раздел «Поэты»: карточки, строки-визитки, портретная галерея и «интересные факты».</p></div>
+      <div class="grp"><h4>Группа «Читатели»</h4><p>Раздел «Тексты»: отбор фрагментов и комментарий по схеме «образ — композиция — звукопись — вывод».</p></div>
+      <div class="grp"><h4>Группа «Режиссёры»</h4><p>Медиатека и интерактив: тест, игры, аудио- и видеоматериалы, проверка ссылок.</p></div>
+    </div>
+    <div class="panel reveal on" style="margin-top:24px">
+      <h3 class="serif">Правовая заметка</h3>
+      <p style="color:var(--silver)">Произведения поэтов, умерших до 1943 года, приведены в объёме, допустимом для учебных целей; тексты охватываемых авторов перешли в общественное достояние. Произведения А. А. Ахматовой (права охраняются до 2037 г.) приводятся в объёме краткого цитирования с указанием источника. Портреты — из фотоархива Викисклада (Wikimedia Commons). Аудио- и видеоматериалы открываются по внешним ссылкам; страница содержит только ссылки на легальные публичные источники.</p>
+      <div class="src">
+      <b>Источники:</b>
+      <ul>
+        <li>Литература. 11 класс: учебник для общеобразовательных организаций. В 2 ч. / В. П. Журавлёв. — М.: Просвещение.</li>
+        <li>Культура.РФ — национальный проект популяризации культуры (раздел «Литература»).</li>
+        <li>Викитека — свободная библиотека текстов произведений, перешедших в общественное достояние.</li>
+        <li>Wikimedia Commons — фотоархив портретов поэтов.</li>
+        <li>Официальные записи чтений — публичные архивы (YouTube, Культура.РФ).</li>
+      </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="orn">✦ ✦ ✦</div>
+  <p class="serif" style="color:#f2ecdd;font-size:17px">«Быть может, всё в жизни лишь средство для ярко-певучих стихов…»</p>
+  <p style="margin-top:8px">Учебная веб-страница «Поэты Серебряного века» · проектная деятельность по литературе · 11 класс</p>
+  <p style="margin-top:4px;font-size:12.5px">Аудио и видео открываются по внешним ссылкам при подключении к интернету.</p>
+</footer>
+
+<script>
+/* ---------- helpers ---------- */
+function imgFail(el){
+  var p=el.parentElement;
+  el.style.display='none';
+  p.classList.add('fallback');
+}
+function imgFail2(el){
+  el.style.display='none';
+  el.parentElement.style.background='linear-gradient(135deg,#2a2148,#3a2d63)';
+  el.parentElement.querySelector('span').style.padding='16px 8px 8px';
+}
+function $(id){return document.getElementById(id)}
+/* reveal on scroll */
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal,.tl-item').forEach(function(el){io.observe(el)});
+
+/* ---------- GAME 1: guess poet by line ---------- */
+var g1=[
+ {q:'«Быть может, всё в жизни лишь средство / для ярко-певучих стихов…»',a:'Валерий Брюсов',o:['Валерий Брюсов','Александр Блок','Константин Бальмонт'],
+  e:'Строки Брюсова из «Поэта» (1907) — краткая формула эстетства символизма: жизнь подчинена искусству.'},
+ {q:'«Я в этот мир пришёл, чтоб видеть Солнце…»',a:'Константин Бальмонт',o:['Константин Бальмонт','Иннокентий Анненский','Николай Гумилёв'],
+  e:'Бальмонт — «певец солнца»: его лирический герой декларирует культ света и стихии.'},
+ {q:'«Мы — пленённые звери…»',a:'Фёдор Сологуб',o:['Фёдор Сологуб','Андрей Белый','Владислав Ходасевич'],
+  e:'Сологуб строит образ несвободы сознания: «пленённый зверь» — человек, запертый в собственной реальности.'},
+ {q:'«Среди миров, в мерцании светил / Одной Звезды я повторяю имя…»',a:'Иннокентий Анненский',o:['Андрей Белый','Иннокентий Анненский','Игорь Северянин'],
+  e:'Анненский — мастер «тихой» философской лирики; само повторение имени здесь важнее чувства любви.'},
+ {q:'«Сегодня, я вижу, особенно грустен твой взгляд…»',a:'Николай Гумилёв',o:['Николай Гумилёв','Александр Блок','Валерий Брюсов'],
+  e:'Это первая строка «Жирафа» — акмеистического образца живописной экзотики и «утешения».'},
+ {q:'«Я, гений Игорь-Северянин, / Своей победой упоён…»',a:'Игорь Северянин',o:['Игорь Северянин','Константин Бальмонт','Владислав Ходасевич'],
+  e:'Самопредставление «гением» — визитная карточка эгофутуризма Северянина.'},
+ {q:'«Ночь, улица, фонарь, аптека…»',a:'Александр Блок',o:['Александр Блок','Андрей Белый','Фёдор Сологуб'],
+  e:'Пять существительных первой строки образуют замкнутый круг «Страшного мира» позднего Блока (1912).'}
+];
+var g1i=0,g1s=0;
+function g1show(){
+  var item=g1[g1i];
+  $('g1q').innerHTML='<p style="font-family:\'Playfair Display\',serif;font-style:italic;font-size:18px;color:#f2ecdd">'+item.q+'</p>';
+  $('g1opts').innerHTML='';
+  item.o.forEach(function(o){
+    var b=document.createElement('span');b.className='opt';b.textContent=o;
+    b.onclick=function(){
+      if(b.dataset.done)return;b.dataset.done='1';
+      Array.prototype.forEach.call($('g1opts').children,function(c){c.dataset.done='1';if(c.textContent===item.a)c.classList.add('ok')});
+      if(o===item.a){g1s++;}else{b.classList.add('no');}
+      $('g1expl').textContent=item.e;$('g1expl').style.display='block';
+      $('g1score').textContent='Баллов: '+g1s+' из '+g1.length;
+    };
+    $('g1opts').appendChild(b);
+  });
+  $('g1expl').style.display='none';
+}
+function g1next(){g1i=(g1i+1)%g1.length;if(g1i===0){$('g1score').textContent='Итог: '+g1s+' из '+g1.length+'. '+(g1s>=6?'Блестяще!':'Хорошее начало — повторите раздел «Поэты».')}g1show();}
+function g1reset(){g1i=0;g1s=0;$('g1score').textContent='';g1show();}
+g1show();
+
+/* ---------- GAME 2: sort by movement ---------- */
+var g2data=[
+ {n:'Валерий Брюсов',m:'sym'},{n:'Константин Бальмонт',m:'sym'},{n:'Андрей Белый',m:'sym'},{n:'Александр Блок',m:'sym'},
+ {n:'Николай Гумилёв',m:'akm'},{n:'Анна Ахматова',m:'akm'},{n:'Игорь Северянин',m:'fut'}
+];
+var g2sel=null,g2done={},g2cnt=0;
+function g2render(){
+  $('g2poets').innerHTML='';
+  g2data.forEach(function(p){
+    if(g2done[p.n])return;
+    var c=document.createElement('span');c.className='chip'+(g2sel===p.n?' sel':'');c.textContent=p.n;
+    c.onclick=function(){g2sel=p.n;g2render();};
+    $('g2poets').appendChild(c);
+  });
+}
+function g2place(m){
+  if(!g2sel){$('g2score').textContent='Сначала выберите поэта ↑';return;}
+  var p=g2data.find(function(x){return x.n===g2sel});
+  if(p.m===m){g2done[p.n]=true;g2cnt++;$('g2score').textContent='Верно! Имена размещены: '+g2cnt+' из 7';}
+  else{$('g2score').textContent='Не тот лагерь — «'+p.n+'» принадлежит другому направлению.';}
+  g2sel=null;g2render();
+  if(g2cnt===7){$('g2score').textContent='Идеально! Все семь имён распределены верно.';}
+}
+function g2reset(){g2sel=null;g2done={};g2cnt=0;$('g2score').textContent='';g2render();}
+g2render();
+
+/* ---------- GAME 3: pseudonyms ---------- */
+var g3=[
+ {name:'Борис Николаевич Бугаев',al:'Андрей Белый',n1:0},
+ {name:'Фёдор Кузьмич Тетерников',al:'Фёдор Сологуб',n1:1},
+ {name:'Игорь Васильевич Лотарёв',al:'Игорь Северянин',n1:2},
+ {name:'Анна Андреевна Горенко',al:'Анна Ахматова',n1:3}
+];
+var g3sel=null,g3done={},g3cnt=0;
+function g3render(){
+  $('g3names').innerHTML='';$('g3alias').innerHTML='';
+  g3.forEach(function(p){
+    if(g3done[p.al])return;
+    var c=document.createElement('span');c.className='chip'+(g3sel===p.n1?' sel':'');c.textContent=p.name;
+    c.onclick=function(){g3sel=p.n1;g3render();};
+    $('g3names').appendChild(c);
+  });
+  g3.forEach(function(p){
+    if(g3done[p.al])return;
+    var c=document.createElement('span');c.className='chip';c.textContent=p.al;
+    c.onclick=function(){
+      if(g3sel===null){$('g3score').textContent='Сначала выберите настоящее имя ↑';return;}
+      if(p.n1===g3sel){g3done[p.al]=true;g3cnt++;$('g3score').textContent='Верно! Псевдонимы разгаданы: '+g3cnt+' из 4';}
+      else{$('g3score').textContent='Мимо! Псевдоним не того поэта.';}
+      g3sel=null;g3render();
+      if(g3cnt===4){$('g3score').textContent='Отлично! Все четыре пары найдены.';}
+    };
+    $('g3alias').appendChild(c);
+  });
+}
+function g3reset(){g3sel=null;g3done={};g3cnt=0;$('g3score').textContent='';g3render();}
+g3render();
+
+/* ---------- QUIZ 12 ---------- */
+var qz=[
+ {q:'Кто автор манифеста символизма 1892 года «О причинах упада и о новых течениях в современной русской литературе»?',o:['Д. С. Мережковский','В. Я. Брюсов','А. А. Блок'],a:0,
+  e:'Лекция Мережковского 1892 года считается точкой отсчёта русского символизма: провозглашены «мистическое содержание» и «вечные начала».'},
+ {q:'В каком году и кем создан «Цех поэтов»?',o:['1911, Гумилёв и Городецкий','1912, Маяковский и Хлебников','1904, Брюсов и Белый'],a:0,
+  e:'«Цех поэтов» создан в 1911 году; название по аналогии со средневековыми цехами подчёркивает культ мастерства — акмеизм.'},
+ {q:'Сборник «Пощёчина общественному вкусу» (1912) — манифест какого направления?',o:['Акмеизма','Футуризма','Символизма'],a:1,
+  e:'Футуризм — поэзия будущего и бунта; сборник потребовал «сбросить классиков с парохода современности».'},
+ {q:'«Быть может, всё в жизни лишь средство для ярко-певучих стихов…» — кто автор?',o:['В. Я. Брюсов','И. Северянин','В. Ф. Ходасевич'],a:0,
+  e:'Строки Брюсова из стихотворения «Поэт» — краткая формула эстетства символизма.'},
+ {q:'Кто из поэтов был директором гимназии, где учился Гумилёв?',o:['Иннокентий Анненский','Фёдор Сологуб','Андрей Белый'],a:0,
+  e:'Анненский — директор Царскосельской гимназии; Гумилёв был его учеником, и влияние Анненского на акмеизм огромно.'},
+ {q:'Кто был избран «королём поэтов» на петроградском вечере 1918 года?',o:['Александр Блок','Владимир Маяковский','Игорь Северянин'],a:2,
+  e:'Северянин победил голосованием, обойдя Блока и Маяковского, — но «свержение» последовало уже через несколько месяцев.'},
+ {q:'Какое свойство образа-символа принципиально для символизма?',o:['Однозначность','Многозначность','Фотографическая точность'],a:1,
+  e:'Символ многозначен: «Прекрасная Дама» — и женщина, и душа мира, и Россия. Однозначное прочтение противоречит эстетике направления.'},
+ {q:'Настоящее имя Андрея Белого?',o:['Борис Бугаев','Игорь Лотарёв','Фёдор Тетерников'],a:0,
+  e:'Андрей Белый — псевдоним Бориса Николаевича Бугаева, теоретика символизма.'},
+ {q:'Псевдоним «Сологуб» скрывал настоящего…',o:['Фёдора Тетерникова','Игоря Лотарёва','Бориса Бугаева'],a:0,
+  e:'Сологуб — псевдоним Фёдора Кузьмича Тетерникова, автора «Мелкого беса».'},
+ {q:'В каком году закончилась «эпоха манифестов» — ушли Блок и Гумилёв?',o:['1918','1921','1934'],a:1,
+  e:'Август 1921: 7-го — смерть Блока, 25-го — расстрел Гумилёва. Две смерти-символа завершили эпоху.'},
+ {q:'Когда «Реквием» Ахматовой впервые был опубликован в СССР?',o:['В 1943 году','В 1966 году','В 1987 году'],a:2,
+  e:'«Реквием» писался в 1935–1940 годах и распространялся в списках и в памяти близких; в СССР опубликован только в 1987-м.'},
+ {q:'Какое направление видит в образе «жирафа» живописную деталь, а не фантасмагорию?',o:['Символизм','Акмеизм','Эгофутуризм'],a:1,
+  e:'Акмеизм строит образ на «весомости» реальной детали: жираф Гумилёва — живописный экзотический образ мастерства, а не символ невидимого мира.'}
+];
+var qzi=0,qzs=0;
+function qzshow(){
+  var item=qz[qzi];
+  $('qzq').innerHTML='<p style="font-weight:600;color:#f2ecdd;margin-bottom:8px">Вопрос '+(qzi+1)+' из '+qz.length+'. '+item.q+'</p>';
+  $('qzopts').innerHTML='';
+  item.o.forEach(function(o,i){
+    var b=document.createElement('span');b.className='opt';b.textContent=o;
+    b.onclick=function(){
+      if(b.dataset.done)return;
+      Array.prototype.forEach.call($('qzopts').children,function(c){c.dataset.done='1';if(c.dataset.idx==item.a)c.classList.add('ok')});
+      if(i===item.a){qzs++;}else{b.classList.add('no');}
+      $('qzexpl').textContent=item.e;$('qzexpl').style.display='block';
+      $('qzscore').textContent='Баллов: '+qzs+' из '+qz.length;
+    };
+    b.dataset.idx=i;
+    $('qzopts').appendChild(b);
+  });
+  $('qzexpl').style.display='none';
+}
+function qznext(){
+  qzi=(qzi+1)%qz.length;
+  if(qzi===0){
+    var verdict;
+    if(qzs>=11)verdict='Магистр Серебряного века! Можете смело вести семинар за учителя.';
+    else if(qzs>=8)verdict='Твёрдый результат. Повторите только то, что «просело».';
+    else if(qzs>=5)verdict='Хорошее начало. Пройдите раздел «Поэты» ещё раз и возвращайтесь.';
+    else verdict='Эпоха ещё ждёт вас — начните с ленты времени и словаря.';
+    $('qzscore').textContent='Итог: '+qzs+' из 12. '+verdict;
+  }
+  qzshow();
+}
+function qzreset(){qzi=0;qzs=0;$('qzscore').textContent='';qzshow();}
+qzshow();
+</script>
+
+
+</body></html>
